@@ -3,7 +3,8 @@
 * ## HTTPS
 HTTPS sai lisatud let encrypti abil, tõestuseks lehele [link.](webdevblog.me). 
 * ## Saidil on näidissisu
-
+Saidile lisatud paar blogipostitust, näitamaks mis teemasi leht haldab: 
+![](file:///Users/krissu/Desktop/Screen%20Shot%202018-01-15%20at%2023.25.13.png)
 * ## Post Type
 * ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele.
 * ## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
