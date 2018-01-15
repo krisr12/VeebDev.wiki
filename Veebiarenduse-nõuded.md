@@ -13,7 +13,7 @@ Ja Custom Post Type UI pluginat. Antud plugina abil loodi kaks post type: Arvust
 Selleks, et lisada postitustele kommentaare, paigaldati DISQUS plugin, mis on ka mobiilsel seadmel töötav (kuigi Wordpress võimaldab ka kohe automaatselt kommentaaride lisamine). Admini lehel pluginate alt otsides, leiab DISQUS-i vaevata üles. Seejärel tuleb lihtsalt see allalaadida ja aktiveerimise nuppu vajutada. Järgmiseks oleks vaja DISQUS lehel oma kasutaja luua, et saaks muuta kommentaaride sätteid. Sellel lehel saab ka kommentaare hallata, ehk kui valida, et kommenteerimisel, tuleb kõigepealt admin need approve-ima, siis see käib läbi DISQUS lehe. Kasutaja loomine on lihtne, nagu ikka. Tuleb ära märkida oma veebilehe aadress, ning plugin ongi valmis kasutamiseks. Wordpress pluginate alt DISQUS-ile vajutades, saab ligi selle Moderation lehele. Samuti saab ka Wordpressis plugina sätteid muuta.
 ![](https://user-images.githubusercontent.com/22071460/34962619-24999cec-fa4d-11e7-9215-b29393f56922.png)
 * ## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
-Kontaktivormi loomiseks kasutati Contact Form 7 pluginat, ja spämmitõrje aktiveerimiseks kasutasin google recaptcha saiti kus pidi lehe ühendama reCAPTCHA. 
+Kontaktivormi loomiseks kasutati Contact Form 7 pluginat, ja spämmitõrje aktiveerimiseks kasutasin google recaptcha saiti kus pidi lehe ühendama reCAPTCHA-ga. 
 ![](https://user-images.githubusercontent.com/22071460/34918637-81b2a0da-f95e-11e7-906e-424f0f11e096.png)
 * ## Saidile on lisatud Google Analytics või alternatiiv.
 
