@@ -16,11 +16,26 @@ Selleks, et lisada postitustele kommentaare, paigaldati DISQUS plugin, mis on ka
 Kontaktivormi loomiseks kasutati Contact Form 7 pluginat, ja spämmitõrje aktiveerimiseks kasutasin google recaptcha saiti kus pidi lehe ühendama reCAPTCHA-ga. 
 ![](https://user-images.githubusercontent.com/22071460/34918637-81b2a0da-f95e-11e7-906e-424f0f11e096.png)
 * ## Saidile on lisatud Google Analytics või alternatiiv.
-
-* ## Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel näpu pühkimisega).
-* ## Saidil on erilahendusena ilus ja huvitav Not Found 404 leht
+Integreerisime lehele Google Analyticsi läbi MonsterInsight pluginni.
+https://www.monsterinsights.com 
+![](https://user-images.githubusercontent.com/22071460/34963131-8ef25f00-fa4f-11e7-861a-d361e8b4246c.png)
+* ## Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel).
+Kuna antud veebilehel ei ole põhirõhk piltidel, siis eraldi galerii selle jaoks ei olnud esmatähtis. Siiski loodi galerii kasutades pluginat NextGEN Gallery. Laadides plugin alla ilmub Wordpressi admini lehel menüüsse kõige alla eraldi Gallery valik. Saab lisada nii palju pilte kui soovid ja lisada galeriile nimi. Seejärel tuleb loodud galeriid lisada postitustele või lehtedele. Selleks ilmub postitust või lehte luues tekstiväljale iseenesest Attach Gallery nupp millel on roheline ruut ikooniks (enda katsetuse põhjal soovitan valida seda nuppu mis asub tekstiväljas, mitte seda mis on Add Media kõrval). Sealt saab valida juba valmis tehtud galerii:
+![](https://user-images.githubusercontent.com/22071462/34963151-ac0eae72-fa4f-11e7-9e61-f88f6f9244b7.png)
+![](https://user-images.githubusercontent.com/22071460/34963215-0e00a1d0-fa50-11e7-99c1-0dec10e68a5f.jpg)
+* ## Saidil on erilahendusena ilus ja huvitav Not Found 404 leht.
+Kasutatud õpetus:
+https://codex.wordpress.org/Creating_an_Error_404_Page
+<br>
+Ascii pärineb siit:
+https://www.ascii-code.com/ascii-art/buildings-and-places/fences.php
+<br>
+![](https://user-images.githubusercontent.com/22045387/34963159-bd346fd4-fa4f-11e7-8a7d-6a6b5ac95d7f.png)
 * ## Saidil on töötav otsing.
+Otsing oli wordpressi sisseehitatud ning toimiv:
+![](https://user-images.githubusercontent.com/22071460/34963393-db77343a-fa50-11e7-95f3-d58c4a777f9d.png)
 * ## Saidil on töötav RSS viide.
+
 * ## Saidil on saidikaart XML kujul (ingl sitemap).
 * ## Saidi kujundus töötab hästi mobiilsel seadmel.
 * ## Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
