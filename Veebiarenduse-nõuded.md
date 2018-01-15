@@ -55,5 +55,10 @@ Kasutatud plugin:
 Favicon by RealFaviconGenerator
 ![](https://user-images.githubusercontent.com/22045387/34963173-cb9113de-fa4f-11e7-926b-fec6ce8acdfd.png)
 * ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine.
-
+A/B testimise plugin: Nelio A/B Testing. Lehe testimiseks valiti Heatmap, kuna see tundus kõige huvitavam ja uuem. Testiti Ürituste lehte. Experiments lehelt tuleb valida loodud eksperimendi juures nuppu Start, et eksperiment tööle panna (vajalik vist ainult Heatmapi puhul). Edaspidi on näha testimise tulemusi Neli A/B Testing nupule vajutades, mis on menüüs kohe alguses.
+![](https://user-images.githubusercontent.com/22071462/34920084-b8701d7a-f975-11e7-904c-46ce99c8fc0f.png)
 * ## Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
+Et lehele sotsiaalvõrgustiku voog lisada, kasutati Facebook Feed WD pluginat. Otsustati lehel kasutada just Facebooki voogu, et saaks lisada DigiTechi lehe postitused lehele, kuna see sobiks väga hästi lehe sisuga kokku.  Loodud voog tuleb lisada ka lehe kujunduse muutmisel Widgetite alla, et see ka lehel nähtav oleks. Siin on valitud sätted:
+![](https://user-images.githubusercontent.com/22071462/34920229-11c2279a-f978-11e7-820e-8dc514c522a6.png)
+<br>
+![](https://user-images.githubusercontent.com/22071462/34920228-11a6e110-f978-11e7-8bd8-9f468c97171b.png)
