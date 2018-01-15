@@ -35,11 +35,25 @@ https://www.ascii-code.com/ascii-art/buildings-and-places/fences.php
 Otsing oli wordpressi sisseehitatud ning toimiv:
 ![](https://user-images.githubusercontent.com/22071460/34963393-db77343a-fa50-11e7-95f3-d58c4a777f9d.png)
 * ## Saidil on töötav RSS viide.
-
+Wordpressi sisseehitatud: webdevblog.me/feed:
+![](https://user-images.githubusercontent.com/22071460/34963482-74466334-fa51-11e7-93a0-55e78a76d137.png)
 * ## Saidil on saidikaart XML kujul (ingl sitemap).
+Sitemapi loomiseks kasutati Google XML sitemap-i pluginat.
+<br>
+Sitemap nähataval [siin.](https://webdevblog.me/sitemap.xml) 
 * ## Saidi kujundus töötab hästi mobiilsel seadmel.
+![](https://user-images.githubusercontent.com/22071460/34919402-1062e76a-f96c-11e7-978e-b52a308a1be6.jpg)
 * ## Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
+Varundamiseks kasutasime pluginat BackupGuard. Plugin loob faili mis sisaldab kogu Wordpressi andmeid. Seejärel saab antud faili salvestada omale sobivale väljundile vajutades loodud failist paremal asuvale sinisele allalaadimis nupule. Allalaadida saab kahte faili: Backup ja Backup log. Need tuleks siis kuhugi salvestada nt Dropbox vms. Kuna meie rühmal ei olnud kusagil enam lisa ruumi, et varunuds salvetsada, siis salvestasin failid enda välise kõvaketta peale. 
+![](https://user-images.githubusercontent.com/22071462/34960369-34c6434a-fa43-11e7-880d-20c3c3584532.png)
 * ## FAVICON'id
+Favicon varastatud siit:
+<br>
+https://www.ardentcreative.com/wp-content/uploads/2013/06/color_web-design-icon-1.png
+<br>
+Kasutatud plugin:
+Favicon by RealFaviconGenerator
+![](https://user-images.githubusercontent.com/22045387/34963173-cb9113de-fa4f-11e7-926b-fec6ce8acdfd.png)
 * ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine.
+
 * ## Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
-* ## 
